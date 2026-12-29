@@ -1,14 +1,14 @@
 # Hi there, I'm Dibhak Vighram 👋
 
-**Software Associate Engineer | Engineering Graduate **
+**Associate Software Engineer | Engineering Graduate**
 
 ---
 
 ### 🧑‍💻 About Me
-I am an undergraduate engineering graduate currently working as a **Digital Marketing & SEO Associate** at **Pine Tokens** in Bengaluru. My background blends hands-on digital marketing, local and technical SEO, and web deployment with a strong interest in transitioning into **DevOps, Cloud, and Python** engineering roles.
+I am an undergraduate engineering graduate currently working as an **Associate Software Engineer** at **Pine Tokens** in Bengaluru. My background blends hands-on technical SEO, web deployment, and analytics with a strong focus on building and scaling software solutions.
 
 - 🌱 Currently working on: **SEO fundamentals, technical SEO, analytics, and Python**
-- 🚀 Career goal: **Transitioning into DevOps, Cloud, or Python technical roles**
+- 🚀 Career goal: **Software Engineering & scalable product development**
 - 🎓 Former **Chief Marketing Officer (CMO)** of my college club
 - 📍 Based in **Bengaluru, Karnataka, India**
 
@@ -40,4 +40,41 @@ I am an undergraduate engineering graduate currently working as a **Digital Mark
 
 | Project | Description | Focus / Tools |
 | :--- | :--- | :--- |
-| **VulnLens** | Security and vulnerability analysis project. | Security Analysis
+| **VulnLens** | Security and vulnerability analysis project. | Security Analysis, Engineering Foundations |
+| **LIFE FIRST Multi Speciality Clinic** (`lifefirstclinics.in`) | Built, deployed, and managed the website along with local SEO for a multi-speciality clinic. | WordPress, Hostinger, Local SEO |
+| **Ayani** | Completed SEO work to improve search visibility. | SEO, Keyword Research |
+| **Scoobuns** *(Concept)* | Conceptualized a mobile food retail startup idea focused on selling bun-based snacks via a scooter-based vending model. | Brand Strategy, Entrepreneurship |
+
+---
+
+### 💼 Experience & Leadership
+
+* **Associate Software Engineer** — *Pine Tokens, Bengaluru*
+  * Working across SEO fundamentals, HTML metadata, blog writing, Google Search Console, Google Analytics, Browser DevTools, LinkedIn Page optimization, and GitHub documentation.
+* **Chief Marketing Officer (CMO)** — *College Club*
+  * Led marketing initiatives, brand strategy, and promotional efforts.
+
+---
+
+### 🎓 Education
+
+* **Bachelor of Engineering** — *Sathyabama Institute of Science and Technology*
+  * Coursework included Physics, Chemistry, and Electrical & Electronics Engineering foundations.
+
+---
+
+### 📊 GitHub Stats
+
+![Dibhak's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight)
+
+---
+
+### 📫 Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dibhak-vighram-047492284/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dibhakvighramsk@gmail.com)
+
+---
+*Thanks for visiting my profile! Always open to learning, collaborating, and connecting with people in Software Engineering, Tech, and Digital Marketing.*
