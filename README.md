@@ -59,7 +59,6 @@ I am an undergraduate engineering graduate currently working as an **Associate S
 ### 🎓 Education
 
 * **Bachelor of Engineering** — *Sathyabama Institute of Science and Technology*
-  * Coursework included Physics, Chemistry, and Electrical & Electronics Engineering foundations.
 
 ---
 
